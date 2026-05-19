@@ -1,0 +1,1 @@
+# dosya-uzantisi-dogrulayici-YEN-
